@@ -1,0 +1,102 @@
+.wrap {width: 1200px;}
+
+.header_main {display: flex;height: 90px;justify-content: space-between;}
+
+.header_logo {width: 300px;}
+
+.header_img {object-fit: contain;height: 90px;}
+
+.header_text {display: flex;justify-content: space-evenly;
+    align-items: center;
+width: 600px;}
+
+
+
+.mainbg_logo {background: url(./img/mainbg.png);background-size: cover;background-position: center;height: 500px;
+display: flex;justify-content: center;align-items: center;}
+
+.mainbg_text {font-size: 48px;color: white;}
+
+.mainbg_text_text {font-size: 32px;color: white;}
+
+
+.about_text {text-align: center;}
+
+.about_yellow {font-size: 24px;color: #ffd700;}
+
+.about_cheese {font-size: 18px;}
+
+.about_bun {font-size: 14px;}
+
+.image_png　{width: 1200px;}
+
+.couse_text {text-align: center;}
+
+
+.course_box {display: flex;}
+
+.header_im {vertical-align: top;}
+
+.course_img {width: 50%;}
+
+.course_text {width: 50%;display: flex;justify-content: center;align-items: center;}
+
+img {width: 100%;}
+
+.course_text {background-color: #fafafa;}
+
+.course_text_text {width: 90%;}
+
+
+.course_one {display: flex;}
+
+.course_two {width: 50%;display: flex;justify-content: center;align-items: center;}
+
+.course_three {width: 50%;}
+
+.header_i {vertical-align: top;}
+
+.course_four {width: 90%;}
+
+
+.course_five {display: flex;}
+
+.course_six {width: 50%;}
+
+.header_c {vertical-align: top;}
+
+.course_seven {width: 50%;display: flex;justify-content: center;align-items: center;}
+
+img {width: 100%;}
+
+.course_seven {background-color: #fafafa;}
+
+.course_eight {width: 90%;}
+
+
+.news {text-align: center;}
+
+.news_moji {color: #ffd700}
+
+
+.news-container {display: flex;justify-content: center;
+align-items: center;}
+
+.news-item {margin-right: 20px;}
+
+
+.more_text {text-align: center;background-color: #ffd700;}
+ .more_text_text {color: white;}
+
+.access {text-align: center;}
+
+.access_ac {height: 150px;background-color: #fafafa;}
+
+iframe {width: 100%;}
+
+.map_text {text-align: center;font-size: 14px;}
+
+.map_text_text {height: 150px #fafafa;}
+
+
+.copyrights {text-align: center;background-color: #707070;color: white;}
